@@ -1,3 +1,5 @@
+![Fusion Team](screenshots/cover.avif)
+
 # Portfolio Link
 [Website's link!](https://team-portfolio-project-one.vercel.app/)
 # Team Members
