@@ -1,5 +1,15 @@
+![Fusion Team](screenshots/cover.avif)
+
 # Portfolio Link
 [Website's link!](https://team-portfolio-project-one.vercel.app/)
+## Screenshots
+
+![Fusion Team landing page](screenshots/home.webp)
+
+![Team member directory](screenshots/team.webp)
+
+![Team statistics section](screenshots/statistics.webp)
+
 # Team Members
 - MANAA Mohaned (Team leader)
 - DOUADI Besmala
